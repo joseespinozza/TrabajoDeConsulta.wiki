@@ -10,25 +10,31 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
           en lugar de definir una función nombrada
 
     1.2) Utilidad de Funciones anónimas
+
          -En cálculo integral o diferencial, a veces se habla directamente de la función o el operador, un claro ejemplo sería cuando estamos 
           formando la solución de un ejercicio matemático puede tener diferentes caminos a su resolución dependiendo de diferentes factores, 
           predecir el camino que usaría un usuario tomando en cuenta las posibilidades hace 
           complicada la ejecución no solamente en Scala sino en cualquier lenguaje de programación, por ende se usaría funciones sin nombre las  
           cuales facilitan el entendimiento y así con el nombre simple de la función se pueda invocar todos los metodos de dicha funcion para el 
           desarrollo de nuestro programa-problema
+
           **Fuentes:[Funciones Anónimas ](https://es.mathworks.com/help/matlab/matlab_prog/anonymous-functions.html)**
 
  2) Funciones con Nombre y Sin Nombre en Scala
+
     2.1) Funciones Con Nombre
+
          -Estas funciones en Scala son las más comunes, las cuales a base de hacer nuestro código de una forma mas lógica, ordenada y limpia, 
           generalmente estas se encargan de arrojar un resultado las cuales pasan por un proceso de recepción de parámetros, el calculo que 
           solicitamos y el tipo de valor que nos arrojara, por ejemplo: def sumar(a: Int, b: Int): Int = a + b
            *Donde usamos def para definir el nombre de nuestra función, en este caso sumar
            *Dentro de los paréntesis serían nuestros parámetros con su tipo de valor correspondiente
            *Terminamos definiendo cómo quiero que trabaje nuestra función, en este caso sumando la variable a + la variable b
+
          **[Funciones Normales Scala](https://www.diegocalvo.es/funcion-en-scala/)**
 
     2.2) Funciones Sin Nombre, Anónimas o Lambdas
+
          -En Scala, las funciones sin nombre o funciones anónimas (también llamadas lambdas) son útiles cuando necesitas definir una función que 
           solo usarás temporalmente, sin necesidad de darle un nombre específico. Se suelen utilizar en métodos de orden superior, como map, 
           filter, o reduce, en los cuales pasas una función como argumento.
