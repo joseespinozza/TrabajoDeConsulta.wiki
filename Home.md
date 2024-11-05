@@ -47,7 +47,17 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
                      pero transformados según la función aplicada: val numeros = List(1, 2, 3, 4)
                                                                    val cuadrados = numeros.map(x => x * x) 
 
-             (FILTER).- 
+             (FILTER).- Selecciona los elementos de parámetros que cumplen con una condición específica asignada por nosotros. La función que le 
+                        pasas a filter lo devuelve en un valor booleano (true o false), además solo los elementos para los que la función 
+                        devuelve true se incluyen en el resultado: val numeros = List(1, 2, 3, 4)
+                                                                   val pares = numeros.filter(x => x % 2 == 0)
+
+             (REDUCE).- Entrelaza todos los elementos de una lista en un solo valor. La función reduce toma dos elementos de la lista y devuelve 
+                        un solo valor, que luego se combina con los siguientes elementos hasta reducir la lista completa a un único valor, cabe 
+                        recalcar que hay que señalar una excepción de error en caso de que nuestra lista solo cuente con un parámetro para que 
+                        nuestro código no se altere: val numeros = List(1, 2, 3, 4)
+                                                     val producto = numeros.reduce((a, b) => a * b)
+  
 
 
 
