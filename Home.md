@@ -104,6 +104,7 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
  
  4) Conclusiones
+    4.1) Recomendaciones Y Observaciones
 
     -A partir del desarrollo de esta consulta pude deducir que el lenguaje Scala implementando funciones con o sin nombre puede apoyar o afectar a 
      nuestro programa, quizás no de una forma funcional pero si en buenas practicas como la poca nitidez del código
@@ -114,9 +115,11 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
     -La forma sorprendente de ver distintos puntos de la lógica en Scala que con la orientación de la primera clase nos indico que este era la 
      forma de aprender Scala, viendo distintas formas lógicas de desarrollar nuestros problemas
 
-    -No cerrarse a solo usar funciones de un tipo, dependiendo de nuestro tipo de proceso a desarrollar podemos alternar nuestras funciones sobre 
-     diferentes variables cómo pueden ser algunas comunes usando funciones con nombre, o en caso de tener alguna con una condición especial 
-     aplicar funciones sin nombre
+    4.2) Opinión personal
+
+      -No cerrarse a solo usar funciones de un tipo, dependiendo de nuestro tipo de proceso a desarrollar podemos alternar nuestras funciones 
+       sobre diferentes variables cómo pueden ser algunas comunes usando funciones con nombre, o en caso de tener alguna con una condición 
+       especial aplicar funciones sin nombre
 
 5) GRACIAS
 
