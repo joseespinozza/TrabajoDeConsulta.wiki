@@ -1,4 +1,5 @@
 TRABAJO DE CONSULTA PROGRAMACION FUNCIONAL Y REACTIVA
+
 Problemática: Implementación de Funciones sin nombre en método Scala y Compararlos con métodos con nombre 
  1) Funciones sin Nombre en Matemáticas
     1.1) Funciones anónimas 
