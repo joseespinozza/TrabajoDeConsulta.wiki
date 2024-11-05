@@ -36,8 +36,20 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
     2.2) Funciones Sin Nombre, Anónimas o Lambdas
 
          -En Scala, las funciones sin nombre o funciones anónimas (también llamadas lambdas) son útiles cuando necesitas definir una función que 
-          solo usarás temporalmente, sin necesidad de darle un nombre específico. Se suelen utilizar en métodos de orden superior, como map, 
-          filter, o reduce, en los cuales pasas una función como argumento.
+          se usarán temporalmente, sin necesidad de darle un nombre específico. Se suelen utilizar en métodos de orden superior, como map, 
+          filter, o reduce, en los cuales pasas una función como argumento. Un ejemplo muy claro sería: (x: Int) => x * x
+           *Donde a diferencia de las de función con nombre no usamos def
+           *Se asigna el parámetro dentro de los paréntesis y el tipo de dato
+           *Y la devolución de esta función sería el cuadrado del parámetro que reciba 
+
+             (MAP).- Convierte cada elemento de una colección aplicando la función ordenada. La función que le pasas a map se aplica a cada 
+                     elemento del parámetro o de una lista de parámetros, y el resultado es una nueva colección con el mismo número de elementos, 
+                     pero transformados según la función aplicada: val numeros = List(1, 2, 3, 4)
+                                                                   val cuadrados = numeros.map(x => x * x) 
+
+             (FILTER).- 
+
+
 
 
 
