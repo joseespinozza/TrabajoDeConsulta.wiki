@@ -31,7 +31,7 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
            *Dentro de los paréntesis serían nuestros parámetros con su tipo de valor correspondiente
            *Terminamos definiendo cómo quiero que trabaje nuestra función, en este caso sumando la variable a + la variable b
 
-         **[Funciones Normales Scala](https://www.diegocalvo.es/funcion-en-scala/)**
+         **Fuentes:[Funciones Normales Scala](https://www.diegocalvo.es/funcion-en-scala/)**
 
     2.2) Funciones Sin Nombre, Anónimas o Lambdas
 
@@ -57,6 +57,9 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
                         recalcar que hay que señalar una excepción de error en caso de que nuestra lista solo cuente con un parámetro para que 
                         nuestro código no se altere: val numeros = List(1, 2, 3, 4)
                                                      val producto = numeros.reduce((a, b) => a * b)
+    2.3) 
+            Fuentes:[Funciones Anónimas Scala](https://campusempresa.com/mod/scala/02-05-anonymous-functions)
+
   
 
 
