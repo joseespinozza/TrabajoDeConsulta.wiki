@@ -2,7 +2,9 @@ TRABAJO DE CONSULTA PROGRAMACION FUNCIONAL Y REACTIVA
 
 Problemática: Implementación de Funciones sin nombre en método Scala y Compararlos con métodos con nombre 
  1) Funciones sin Nombre en Matemáticas
+
     1.1) Funciones anónimas 
+
          -En matemáticas se pueden usar expresiones sin necesidad de darles un nombre específico a las funciones. Esto es común en 
           temas como el cálculo(financiero, tributario, científico), en donde podemos trabajar con funciones anónimas o expresiones matemáticas 
           en lugar de definir una función nombrada
