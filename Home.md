@@ -92,6 +92,7 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
 
     3.1) Pasos a Realizar
+
          -Paso 1: Entender la función con nombre
 
            *Esta función toma un número entero n y devuelve el producto de todos los números desde 1 hasta n
@@ -103,12 +104,16 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
  
  4) Conclusiones
+
     -A partir del desarrollo de esta consulta pude deducir que el lenguaje Scala implementando funciones con o sin nombre puede apoyar o afectar a 
      nuestro programa, quizás no de una forma funcional pero si en buenas practicas como la poca nitidez del código
+
     -Nuevas formas de poder realizar los códigos según diferentes tipos de lógica que lleguemos a ocupar, dependiendo de la problemática podemos 
      decidir que tipo de funciones nos convienen
+
     -La forma sorprendente de ver distintos puntos de la lógica en Scala que con la orientación de la primera clase nos indico que este era la 
      forma de aprender Scala, viendo distintas formas lógicas de desarrollar nuestros problemas
+
     -No cerrarse a solo usar funciones de un tipo, dependiendo de nuestro tipo de proceso a desarrollar podemos alternar nuestras funciones sobre 
      diferentes variables cómo pueden ser algunas comunes usando funciones con nombre, o en caso de tener alguna con una condición especial 
      aplicar funciones sin nombre
