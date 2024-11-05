@@ -119,9 +119,9 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
     4.2) Opinión personal
 
-      -No cerrarse a solo usar funciones de un tipo, dependiendo de nuestro tipo de proceso a desarrollar podemos alternar nuestras funciones 
-       sobre diferentes variables cómo pueden ser algunas comunes usando funciones con nombre, o en caso de tener alguna con una condición 
-       especial aplicar funciones sin nombre
+      `-No cerrarse a solo usar funciones de un tipo, dependiendo de nuestro tipo de proceso a desarrollar podemos alternar nuestras funciones `
+       `sobre diferentes variables cómo pueden ser algunas comunes usando funciones con nombre, o en caso de tener alguna con una condición `
+       `especial aplicar funciones sin nombre`
 
 5) GRACIAS
 
