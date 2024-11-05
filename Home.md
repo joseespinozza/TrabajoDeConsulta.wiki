@@ -57,7 +57,26 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
                         recalcar que hay que señalar una excepción de error en caso de que nuestra lista solo cuente con un parámetro para que 
                         nuestro código no se altere: val numeros = List(1, 2, 3, 4)
                                                      val producto = numeros.reduce((a, b) => a * b)
-    2.3) 
+
+    2.3) Comparación entre Ambas Funciones 
+
+         -Syntaxis.-
+
+                    (Función con nombre): *)Se define utilizando def, y recibe un nombre que se usa para llamarla
+                                          *)Tiene una sintaxis más completa y clara, y puede ser reutilizada en varias partes del código
+
+                    (Función sin nombre): *)Usualmente, se utiliza una expresión de función con el operador => (lambda)
+                                          *)Es más concisa y se usa solo en contextos específicos, como argumentos de funciones de orden superior
+                                            o en operaciones temporales.
+         -Legibilidad.-
+                    (Función con nombre): *)Al darle un nombre el código es más fácil de entender, especialmente en funciones complejas o largas.
+                                          *)
+
+                    (Función sin nombre): *)Usualmente, se utiliza una expresión de función con el operador => (lambda)
+                                          *)Es más concisa y se usa solo en contextos específicos, como argumentos de funciones de orden superior
+                                            o en operaciones temporales.
+
+
             Fuentes:[Funciones Anónimas Scala](https://campusempresa.com/mod/scala/02-05-anonymous-functions)
 
   
