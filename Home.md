@@ -67,15 +67,22 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
                     (Función sin nombre): *)Usualmente, se utiliza una expresión de función con el operador => (lambda)
                                           *)Es más concisa y se usa solo en contextos específicos, como argumentos de funciones de orden superior
-                                            o en operaciones temporales.
+                                            o en operaciones temporales
          -Legibilidad.-
-                    (Función con nombre): *)Al darle un nombre el código es más fácil de entender, especialmente en funciones complejas o largas.
-                                          *)
+                    (Función con nombre): *)Al darle un nombre el código es más fácil de entender, especialmente en funciones complejas o largas
+                                          *)El código se vuelve autoexplicativo, ya que el nombre de la función indica su propósito
 
-                    (Función sin nombre): *)Usualmente, se utiliza una expresión de función con el operador => (lambda)
-                                          *)Es más concisa y se usa solo en contextos específicos, como argumentos de funciones de orden superior
-                                            o en operaciones temporales.
+                    (Función sin nombre): *)Para funciones simples y cortas, puede hacer el código más conciso y fácil de leer
+                                          *)El uso de una función sin nombre puede hacer que el código sea difícil de entender, ya que no hay un 
+                                            nombre que describa su propósito
 
+         -Reutilización.-
+                    (Función con nombre): *)Se puede reutilizar en diferentes partes del código, lo que es útil cuando se necesita realizar la 
+                                            misma operación en varios lugares
+                                          
+
+                    (Función sin nombre): *)No se puede reutilizar fácilmente ya que, al no tener nombre, suele ser específica a un contexto 
+                                            determinado
 
             Fuentes:[Funciones Anónimas Scala](https://campusempresa.com/mod/scala/02-05-anonymous-functions)
 
