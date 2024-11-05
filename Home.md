@@ -104,6 +104,7 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
  
  4) Conclusiones
+
     4.1) Recomendaciones Y Observaciones
 
     -A partir del desarrollo de esta consulta pude deducir que el lenguaje Scala implementando funciones con o sin nombre puede apoyar o afectar a 
@@ -114,6 +115,7 @@ Problemática: Implementación de Funciones sin nombre en método Scala y Compar
 
     -La forma sorprendente de ver distintos puntos de la lógica en Scala que con la orientación de la primera clase nos indico que este era la 
      forma de aprender Scala, viendo distintas formas lógicas de desarrollar nuestros problemas
+
 
     4.2) Opinión personal
 
