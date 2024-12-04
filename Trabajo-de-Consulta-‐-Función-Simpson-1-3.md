@@ -13,11 +13,7 @@ siguiente:
 
    1. El tipo de dato que devolverá la función integración
    2. ¿Cuáles son los parámetros que recibe la función?
-  ![image](https://github.com/user-attachments/assets/83e19292-2ba6-4472-aaf9-b7d990b79634)
-
-  ![image](https://github.com/user-attachments/assets/40e9dbd8-6424-47ec-9001-2616164ec108)
-
-  ![image](https://github.com/user-attachments/assets/d9737cac-4d99-4bd7-9ac2-414b65189c9a)
+![image](https://github.com/user-attachments/assets/9197619b-27ac-4895-8916-3ebe44221aaa)
 
 
 2. Aproxima el valor de las siguientes integrales definidas usando la función integración creada en el paso 1.
